@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050816;
+  color: white;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #070d1f;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #00e5ff;
+}
+
+.navbar a {
+  margin-left: 25px;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #00e5ff;
+}
+
+.home {
+  min-height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 10%;
+}
+
+.hello {
+  color: #00e5ff;
+  letter-spacing: 2px;
+}
+
+.home-content h1 {
+  font-size: 70px;
+  margin: 10px 0;
+  background: linear-gradient(90deg, #6c63ff, #00e5ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.home-content h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.home-content p {
+  max-width: 600px;
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+
+.home-image img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #00e5ff;
+  box-shadow: 0 0 30px #00e5ff;
+}
+
+.buttons {
+  margin-top: 25px;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: linear-gradient(90deg, #6c63ff, #00e5ff);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  margin-right: 10px;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #00e5ff;
+}
+
+.social {
+  margin-top: 25px;
+}
+
+.social a {
+  font-size: 35px;
+  margin-right: 15px;
+  color: #00e5ff;
+}
+
+section {
+  padding: 100px 10%;
+}
+
+h2 {
+  margin-bottom: 30px;
+  font-size: 40px;
+  color: #00e5ff;
+}
+
+.skills-grid,
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.skills-grid div,
+.card {
+  background: #111827;
+  padding: 25px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.skills-grid div:hover,
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.contact p {
+  margin: 10px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #070d1f;
+}
+
+@media (max-width: 900px) {
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .home-content h1 {
+    font-size: 50px;
+  }
+
+  .home-image img {
+    width: 250px;
+    height: 250px;
+    margin-bottom: 30px;
+  }
+}
